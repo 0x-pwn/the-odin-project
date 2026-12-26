@@ -58,3 +58,29 @@ if (humanChoice === "paper" && computerschoice === "scissor") {
     return result;
 }
 }
+
+function playGame() {
+
+if (humanscore==5) {
+    console.log("You Won the Game");
+    return;
+}
+
+else if (computerscore==5) {
+    console.log("Computer Won the Game");
+    return;
+}
+
+console.log("Your Score: " + humanscore);
+console.log("Computer Score: " + computerscore);
+
+let computerschoice= getcomputerschoice();
+let humanChoice = getHumanChoice();
+
+let result = playRound(humanChoice, computerschoice);
+
+console.log(result);
+
+playGame()
+
+}
