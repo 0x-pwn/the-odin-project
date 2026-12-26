@@ -84,3 +84,6 @@ console.log(result);
 playGame()
 
 }
+
+let humanscore = 0;
+let computerscore = 0;
